@@ -1,0 +1,167 @@
+# Concept-Engine .gitignore
+# (Submodule - root .gitignore does not apply)
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Environment files
+.env
+.envrc
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+.bmad-core/
+.claude/
+.cursor/
+.gemini/
+web-bundles/
+
+# Testing
+.coverage
+coverage.xml
+.pytest_cache/
+htmlcov/
+
+# Logs
+*.log
+app.log
+logs/
+
+# Test data
+examples/data/*
+
+# Unignore the sample data
+!examples/data/20_newsgroups/
+!examples/data/reddit_coronavirus/
+
+# System-specific
+run-c-engine.sh 
+.env
+
+# Project-specific data (legacy)
+data/*
+!data/20_newsgroups/
+!data/reddit_coronavirus/
+!data/.gitkeep
+
+# User projects
+projects/*
+!projects/.gitkeep
+
+# LLM artifacts and models
+llm/
+models/
+artifacts/
+*.model
+*.bin
+*.safetensors
+
+# Machine Learning / AI
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.weights
+*.bin
+*.safetensors
+
+# Hugging Face cache
+.cache/
+transformers_cache/
+huggingface/
+
+# Weights & Biases
+wandb/
+
+# TensorBoard
+runs/
+tensorboard_logs/
+
+# Model checkpoints
+checkpoints/
+models/
+artifacts/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Package managers
+poetry.lock
+Pipfile.lock
+
+# Security
+*.pem
+*.key
+*.crt
+*.p12
+secrets.json
+.secrets/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# System-specific
+run-c-engine.sh 
+
+# Project-specific data
+data/*
+!data/20_newsgroups/
+!data/reddit_coronavirus/
+!data/.gitkeep
+
+projects/*
+!projects/.gitkeep

@@ -1,0 +1,32 @@
+{
+    "adapter": {
+        "source": "bluesky_ih",
+        "config": {
+            "database_url": "IH_DATABASE_URL",
+            "filter_name": "israel-iran",
+            "search_term": "",
+            "start_time": "2025-05-01T00:00:00Z",
+            "end_time": "2025-06-23T00:00:00Z",
+            "max_docs": 20000,
+            "max_doc_chars": 1000,
+            "min_doc_words": 10,
+            "retry_config": {
+                "max_retries": 3,
+                "retry_delay": 1.0,
+                "backoff_factor": 2.0
+            }
+        }
+    },
+    "pipeline": {
+        "components": [
+            "language_translator",
+            "emotion_detector",
+            "text_embedder"
+        ],
+        "configs": [
+            {"assume_english": true},
+            {"batch_size": 128},
+            {"batch_size": 128}
+        ]
+    }
+} 

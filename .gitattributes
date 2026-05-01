@@ -1,0 +1,4 @@
+# .gitattributes
+
+# Make project shell scripts executable
+*.sh text eol=lf executable

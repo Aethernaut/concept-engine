@@ -1,0 +1,23 @@
+{
+    "adapter": {
+        "source": "twenty_newsgroups",
+        "config": {
+            "filepath": "./examples/data/20_newsgroups/20_newsgroups_15000.jsonl",
+            "max_docs": 15000,
+            "max_doc_chars": 2000,
+            "min_doc_words": 10
+        }
+    },
+    "pipeline": {
+        "components": [
+            "language_translator",
+            "emotion_detector",
+            "text_embedder"
+        ],
+        "configs": [
+            {"assume_english": true},
+            {"batch_size": 128},
+            {"batch_size": 128}
+        ]
+    }
+} 

@@ -1,0 +1,12 @@
+{
+    "policy": "NONE",
+    "is_dynamic": false,
+    "frames_start": "EARLIEST_DATE",
+    "frame_duration_days": 7,
+    "frame_overlap": 0.25,
+    "num_active_frames": 3,
+    "embedding_dim": 10,
+    "max_documents": 100000,
+    "min_documents": 1000,
+    "stopwords": []
+} 

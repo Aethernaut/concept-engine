@@ -1,0 +1,58 @@
+[tool.poetry]
+name = "concept-engine"
+version = "0.1.1"
+description = "ConceptEngine dynamic topic modeling system."
+authors = ["John Risch <j.s.risch@gmail.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+pydantic = {extras = ["email"], version = "^2.10.4"}
+pydantic-settings = "^2.0"
+# PyTorch versions for CUDA 12.x compatibility
+torch = "2.2.0"
+torchvision = "0.17.0" 
+torchaudio = "2.2.0"
+opensearch-py = "^2.0.0"
+python-dotenv = "^1.0.0"
+regex = "^2024.11.6"
+pandas = ">=1.5.3,<2.0.0"
+langdetect = "^1.0.9"
+transformers = { git = "https://github.com/huggingface/transformers.git", branch = "main", extras = ["torch"] }
+tiktoken = "^0.8.0"
+protobuf = "^5.29.2"
+numpy = ">=1.23.0,<2.0.0"
+blobfile = "^3.0.0"
+sentencepiece = "^0.2.0"
+pyarrow = "^18.1.0"
+fastparquet = "^2024.11.0"
+sentence-transformers = "^3.3.1"
+datasets = "^3.2.0"
+# Keeping CPU version for fallback
+umap-learn = "^0.5.7"
+hdbscan = "^0.8.33"
+bertopic = "^0.16.4"
+poetry-plugin-export = "^1.9.0"
+geopandas = "^1.0.1"
+lonboard = "^0.10.4"
+gliner = "^0.2.16"
+fastapi = "^0.115.12"
+uvicorn = "^0.34.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0"
+pytest-asyncio = "^0.23.0"
+ruff = "^0.1.9"
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+select = ["E", "F", "I", "N", "W", "UP", "TID"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+asyncio_mode = "auto"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

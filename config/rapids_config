@@ -1,0 +1,5 @@
+# RAPIDS configuration
+export PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export CONDA_PYTHON="/home/jrisch/miniconda3/envs/rapids/bin/python"
+export RAPIDS_SCRIPT="$PROJECT_DIR/services/rapids_service.py"
+export PYTHONPATH="$PROJECT_DIR:$PYTHONPATH"
